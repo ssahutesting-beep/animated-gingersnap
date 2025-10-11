@@ -10,3 +10,6 @@ yarn-error.log*
 
 .vscode/*
 .env
+.idea
+playwright-report
+test-results
