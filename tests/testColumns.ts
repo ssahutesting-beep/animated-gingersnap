@@ -1,5 +1,5 @@
 import fs from 'fs';
-import {expect, test} from './fixtures/pageFixture';
+import {expect, test} from './fixtures/pageFixture.js';
 
 const testData = JSON.parse(fs.readFileSync('./tests/data.json', 'utf-8'));
 

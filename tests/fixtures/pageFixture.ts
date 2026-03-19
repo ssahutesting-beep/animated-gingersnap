@@ -1,4 +1,4 @@
-import {loginTest} from './loginFixture';
+import {loginTest} from './loginFixture.js';
 import {Page} from '@playwright/test';
 
 type PageHelpers = {

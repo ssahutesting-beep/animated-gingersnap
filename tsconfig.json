@@ -1,11 +1,13 @@
 {
   "compilerOptions": {
     "target": "es2016",
-    "module": "commonjs",
+   "module": "NodeNext",
+   "moduleResolution": "NodeNext",
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
-    "strict": true,
+    "strict": false,
     "skipLibCheck": true,
+   "lib": ["es2016", "dom", "dom.iterable"],
     "outDir": "dist"
   },
   "include": [

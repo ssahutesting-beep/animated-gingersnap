@@ -1,5 +1,5 @@
 import { expect, Page } from '@playwright/test';
-import { DASHBOARD_H1 } from '../constants';
+import { DASHBOARD_H1 } from '../constants.js';
 
 export class LoginPage {
     readonly page: Page;
@@ -15,7 +15,8 @@ export class LoginPage {
     }
 
     async goto(baseUrl: string) {
-        await this.page.goto(baseUrl);
+       const url = baseUrl || this.page.url() || '/';
+       await this.page.goto(url);
     }
 
     async login(baseUrl: string, email: string, password: string) {
